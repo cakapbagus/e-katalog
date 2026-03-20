@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">IT School — E-Katalog Layanan Digital untuk UMKM</title>
+  <meta name="description" content="E-Katalog layanan IT profesional untuk UMKM — Web Development, Fotografi, Videografi, Robotika, IoT. Harga terjangkau, kualitas profesional, tim berpengalaman." />
+  <meta property="og:title" id="og-title" content="IT School — Solusi Digital untuk UMKM" />
+  <meta property="og:description" content="Web Development, Fotografi, Videografi, Robotika & IoT untuk bisnis Anda." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- App CSS -->
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/navbar.css" />
+  <link rel="stylesheet" href="assets/css/hero.css" />
+  <link rel="stylesheet" href="assets/css/services.css" />
+  <link rel="stylesheet" href="assets/css/packages.css" />
+  <link rel="stylesheet" href="assets/css/portfolio.css" />
+  <link rel="stylesheet" href="assets/css/testimonials.css" />
+  <link rel="stylesheet" href="assets/css/faq.css" />
+  <link rel="stylesheet" href="assets/css/contact.css" />
+  <link rel="stylesheet" href="assets/css/footer.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#" class="nav-logo" id="nav-logo-link">
+      <img src="assets/images/logo.svg" id="nav-logo-img" alt="Logo" width="38" height="38" />
+      <div class="nav-logo-text">
+        <span class="js-school-name">IT School</span>
+        <span class="js-school-tagline">Solusi Digital</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#layanan" class="nav-link">Layanan</a></li>
+      <li><a href="#paket" class="nav-link">Paket & Harga</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#testimoni" class="nav-link">Testimoni</a></li>
+      <li><a href="#faq" class="nav-link">FAQ</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="#" class="btn btn--wa btn--sm" id="nav-wa-btn">
+        <i class="fa-brands fa-whatsapp"></i> Hubungi Kami
+      </a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu" role="navigation">
+  <a href="#layanan" class="mobile-link" data-close-menu>Layanan</a>
+  <a href="#paket" class="mobile-link" data-close-menu>Paket &amp; Harga</a>
+  <a href="#portfolio" class="mobile-link" data-close-menu>Portfolio</a>
+  <a href="#testimoni" class="mobile-link" data-close-menu>Testimoni</a>
+  <a href="#faq" class="mobile-link" data-close-menu>FAQ</a>
+  <div class="mobile-menu-cta">
+    <a href="#" class="btn btn--wa" id="mobile-wa-btn">
+      <i class="fa-brands fa-whatsapp"></i> Hubungi via WhatsApp
+    </a>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero__content">
+    <div class="hero__tag">
+      <i class="fa-solid fa-bolt"></i>
+      Solusi Teknologi untuk UMKM Indonesia
+    </div>
+
+    <h1 class="hero__title">
+      Layanan Digital<br>
+      <span>Profesional &amp; Terjangkau</span>
+    </h1>
+
+    <p class="hero__subtitle">
+      Dari website toko online, foto produk, video promosi, hingga sistem IoT dan robot otomasi —
+      kami hadirkan teknologi yang berdampak nyata untuk bisnis Anda.
+    </p>
+
+    <div class="hero__chips">
+      <button class="hero__chip" onclick="filterAndScroll('web')"><i class="fa-solid fa-globe"></i> Web Development</button>
+      <button class="hero__chip" onclick="filterAndScroll('foto')"><i class="fa-solid fa-camera"></i> Fotografi</button>
+      <button class="hero__chip" onclick="filterAndScroll('video')"><i class="fa-solid fa-film"></i> Videografi</button>
+      <button class="hero__chip" onclick="filterAndScroll('training')"><i class="fa-solid fa-chalkboard-user"></i> Training</button>
+      <button class="hero__chip" onclick="filterAndScroll('iot')"><i class="fa-solid fa-wifi"></i> IoT</button>
+      <button class="hero__chip" onclick="filterAndScroll('design')"><i class="fa-solid fa-swatchbook"></i> Desain Grafis</button>
+      <button class="hero__chip" onclick="filterAndScroll('mobile')"><i class="fa-solid fa-mobile-screen"></i> Mobile</button>
+      <button class="hero__chip" onclick="filterAndScroll('digital')"><i class="fa-solid fa-bullhorn"></i> Digital Marketing</button>
+      <button class="hero__chip" onclick="filterAndScroll('content')"><i class="fa-solid fa-pen-nib"></i> Content Creative</button>
+      <button class="hero__chip" onclick="filterAndScroll('data')"><i class="fa-solid fa-database"></i> Data</button>
+      <button class="hero__chip" onclick="filterAndScroll('niche')"><i class="fa-solid fa-wand-magic-sparkles"></i> Niche</button>
+    </div>
+
+    <div class="hero__actions">
+      <a href="#layanan" class="btn btn--primary btn--lg">
+        <i class="fa-solid fa-th-large"></i> Lihat Semua Layanan
+      </a>
+      <a href="#" class="btn btn--outline btn--lg" id="hero-wa-btn">
+        <i class="fa-brands fa-whatsapp"></i> Konsultasi Gratis
+      </a>
+    </div>
+
+    <div class="hero__stats">
+      <div class="hero__stat">
+        <span class="hero__stat-number">50+</span>
+        <span class="hero__stat-label">Klien Puas</span>
+      </div>
+      <div class="hero__stat">
+        <span class="hero__stat-number">5+</span>
+        <span class="hero__stat-label">Kategori Layanan</span>
+      </div>
+      <div class="hero__stat">
+        <span class="hero__stat-number">20+</span>
+        <span class="hero__stat-label">Jenis Layanan</span>
+      </div>
+      <div class="hero__stat">
+        <span class="hero__stat-number">100%</span>
+        <span class="hero__stat-label">Garansi Kepuasan</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <i class="fa-solid fa-chevron-down"></i>
+    <span>Scroll</span>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     KEUNGGULAN KAMI
+════════════════════════════════════════════════════ -->
+<section class="section section--light" id="keunggulan">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Mengapa Memilih Kami</div>
+      <h2 class="section-title">Keunggulan <span class="js-school-name">IT School</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Kami berkomitmen memberikan layanan terbaik dengan harga yang bersahabat untuk mendukung pertumbuhan bisnis Anda.</p>
+    </div>
+
+    <div class="advantages-grid">
+      <div class="advantage-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="advantage-card__icon"><i class="fa-solid fa-tags"></i></div>
+        <h3 class="advantage-card__title">Harga Transparan</h3>
+        <p class="advantage-card__desc">Paket harga jelas, tanpa biaya tersembunyi. Cocok untuk budget UMKM yang terbatas.</p>
+      </div>
+      <div class="advantage-card" data-aos="fade-up" data-aos-delay="80">
+        <div class="advantage-card__icon"><i class="fa-solid fa-users"></i></div>
+        <h3 class="advantage-card__title">Tim Profesional</h3>
+        <p class="advantage-card__desc">Dikerjakan oleh tim IT berpengalaman yang selalu mengikuti perkembangan teknologi terkini.</p>
+      </div>
+      <div class="advantage-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="advantage-card__icon"><i class="fa-solid fa-rotate-left"></i></div>
+        <h3 class="advantage-card__title">Garansi Revisi</h3>
+        <p class="advantage-card__desc">Setiap paket sudah termasuk revisi. Kami tidak berhenti sampai Anda benar-benar puas.</p>
+      </div>
+      <div class="advantage-card" data-aos="fade-up" data-aos-delay="240">
+        <div class="advantage-card__icon"><i class="fa-solid fa-headset"></i></div>
+        <h3 class="advantage-card__title">Support After-Sales</h3>
+        <p class="advantage-card__desc">Kami tetap mendampingi Anda setelah proyek selesai melalui periode support yang termasuk di setiap paket.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     LAYANAN
+════════════════════════════════════════════════════ -->
+<section class="section" id="layanan">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Katalog Layanan</div>
+      <h2 class="section-title">Semua <span>Layanan Kami</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Pilih layanan yang sesuai kebutuhan bisnis Anda. Klik "Lihat Paket" untuk melihat detail harga.</p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs" id="filter-tabs" data-aos="fade-up" role="tablist">
+      <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">
+        <i class="fa-solid fa-th-large"></i> Semua
+      </button>
+      <button class="filter-tab" data-filter="web" role="tab" aria-selected="false">
+        <i class="fa-solid fa-globe"></i> Web Dev
+      </button>
+      <button class="filter-tab" data-filter="foto" role="tab" aria-selected="false">
+        <i class="fa-solid fa-camera"></i> Fotografi
+      </button>
+      <button class="filter-tab" data-filter="video" role="tab" aria-selected="false">
+        <i class="fa-solid fa-film"></i> Videografi
+      </button>
+      <button class="filter-tab" data-filter="training" role="tab" aria-selected="false">
+        <i class="fa-solid fa-chalkboard-user"></i> Training
+      </button>
+      <button class="filter-tab" data-filter="iot" role="tab" aria-selected="false">
+        <i class="fa-solid fa-wifi"></i> IoT
+      </button>
+      <button class="filter-tab" data-filter="design" role="tab" aria-selected="false">
+        <i class="fa-solid fa-swatchbook"></i> Desain
+      </button>
+      <button class="filter-tab" data-filter="mobile" role="tab" aria-selected="false">
+        <i class="fa-solid fa-mobile-screen"></i> Mobile
+      </button>
+      <button class="filter-tab" data-filter="digital" role="tab" aria-selected="false">
+        <i class="fa-solid fa-bullhorn"></i> Digital Marketing
+      </button>
+      <button class="filter-tab" data-filter="content" role="tab" aria-selected="false">
+        <i class="fa-solid fa-pen-nib"></i> Content Creative
+      </button>
+      <button class="filter-tab" data-filter="data" role="tab" aria-selected="false">
+        <i class="fa-solid fa-database"></i> Data
+      </button>
+      <button class="filter-tab" data-filter="niche" role="tab" aria-selected="false">
+        <i class="fa-solid fa-wand-magic-sparkles"></i> Niche
+      </button>
+    </div>
+
+    <!-- Service Cards Grid -->
+    <div class="card-grid" id="services-grid">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     PAKET & HARGA
+════════════════════════════════════════════════════ -->
+<section class="section section--light" id="paket">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Paket &amp; Harga</div>
+      <h2 class="section-title">Pilih <span>Paket yang Tepat</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Pilih layanan untuk melihat paket harga secara detail. Semua paket bisa dikustomisasi sesuai kebutuhan.</p>
+    </div>
+
+    <!-- Service Selector -->
+    <div class="packages-service-select" id="pkg-tabs" data-aos="fade-up">
+      <!-- Rendered by JS -->
+    </div>
+
+    <!-- Selected Service Title -->
+    <div class="packages-service-title" id="pkg-service-title" data-aos="fade-up">
+      <!-- Rendered by JS -->
+    </div>
+
+    <!-- Package Cards -->
+    <div class="packages-grid" id="packages-grid">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     PORTFOLIO
+════════════════════════════════════════════════════ -->
+<section class="section" id="portfolio">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Hasil Karya</div>
+      <h2 class="section-title">Portfolio <span>Terbaik Kami</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Beberapa proyek yang telah kami kerjakan bersama klien UMKM dan pengusaha dari berbagai bidang.</p>
+    </div>
+
+    <!-- Portfolio Filter -->
+    <div class="filter-tabs" id="portfolio-filter-tabs" data-aos="fade-up">
+      <button class="filter-tab active" data-portfolio-filter="all"><i class="fa-solid fa-th-large"></i> Semua</button>
+      <button class="filter-tab" data-portfolio-filter="web"><i class="fa-solid fa-globe"></i> Web</button>
+      <button class="filter-tab" data-portfolio-filter="foto"><i class="fa-solid fa-camera"></i> Foto</button>
+      <button class="filter-tab" data-portfolio-filter="video"><i class="fa-solid fa-film"></i> Video</button>
+      <button class="filter-tab" data-portfolio-filter="training"><i class="fa-solid fa-chalkboard-user"></i> Training</button>
+      <button class="filter-tab" data-portfolio-filter="iot"><i class="fa-solid fa-wifi"></i> IoT</button>
+      <button class="filter-tab" data-portfolio-filter="design"><i class="fa-solid fa-swatchbook"></i> Desain</button>
+      <button class="filter-tab" data-portfolio-filter="mobile"><i class="fa-solid fa-mobile-screen"></i> Mobile</button>
+      <button class="filter-tab" data-portfolio-filter="digital"><i class="fa-solid fa-bullhorn"></i> Digital Marketing</button>
+      <button class="filter-tab" data-portfolio-filter="content"><i class="fa-solid fa-pen-nib"></i> Content Creative</button>
+      <button class="filter-tab" data-portfolio-filter="data"><i class="fa-solid fa-database"></i> Data</button>
+      <button class="filter-tab" data-portfolio-filter="niche"><i class="fa-solid fa-wand-magic-sparkles"></i> Niche</button>
+    </div>
+
+    <!-- Portfolio Grid -->
+    <div class="portfolio-grid" id="portfolio-grid">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio Detail">
+  <button class="lightbox__close" id="lightbox-close" aria-label="Tutup">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Sebelumnya">
+    <i class="fa-solid fa-chevron-left"></i>
+  </button>
+  <div class="lightbox__inner" id="lightbox-content">
+    <!-- Rendered by JS -->
+  </div>
+  <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Berikutnya">
+    <i class="fa-solid fa-chevron-right"></i>
+  </button>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     CARA KERJA
+════════════════════════════════════════════════════ -->
+<section class="section section--light" id="cara-kerja">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Proses Kerja</div>
+      <h2 class="section-title">Cara <span>Memulai Proyek</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Proses kami sederhana dan transparan. Mulai dari konsultasi hingga serah terima hanya 4 langkah.</p>
+    </div>
+
+    <div class="timeline" data-aos="fade-up">
+      <div class="timeline-step">
+        <div class="timeline-step__num">1</div>
+        <div>
+          <h3 class="timeline-step__title">Konsultasi Gratis</h3>
+          <p class="timeline-step__desc">Chat via WhatsApp, ceritakan kebutuhan bisnis Anda. Kami analisis dan rekomendasikan solusi terbaik.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-step__num">2</div>
+        <div>
+          <h3 class="timeline-step__title">Penawaran &amp; Kesepakatan</h3>
+          <p class="timeline-step__desc">Kami kirim proposal detail beserta timeline. Setelah sepakat, DP 50% untuk memulai pengerjaan.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-step__num">3</div>
+        <div>
+          <h3 class="timeline-step__title">Pengerjaan &amp; Update</h3>
+          <p class="timeline-step__desc">Tim kami mengerjakan proyek dengan update berkala. Anda bisa memberi feedback di setiap tahapan.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-step__num">4</div>
+        <div>
+          <h3 class="timeline-step__title">Serah Terima &amp; Support</h3>
+          <p class="timeline-step__desc">Proyek selesai, pelunasan dilakukan, dan kami tetap mendampingi Anda selama periode support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     TESTIMONI
+════════════════════════════════════════════════════ -->
+<section class="section" id="testimoni">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Testimoni Klien</div>
+      <h2 class="section-title">Kata Mereka yang Sudah <span>Bersama Kami</span></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="testimonials-wrap" data-aos="fade-up">
+      <div class="swiper swiper-testimonial" id="testimonial-swiper">
+        <div class="swiper-wrapper" id="testimonial-wrapper">
+          <!-- Rendered by JS -->
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     FAQ
+════════════════════════════════════════════════════ -->
+<section class="section section--light" id="faq">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Pertanyaan yang <span>Sering Ditanyakan</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Tidak menemukan jawaban yang Anda cari? Hubungi kami langsung via WhatsApp.</p>
+    </div>
+
+    <div class="faq-list" id="faq-list" data-aos="fade-up">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     CTA BANNER
+════════════════════════════════════════════════════ -->
+<section class="cta-banner" id="kontak">
+  <div class="cta-banner__inner" data-aos="fade-up">
+    <div class="cta-banner__tag">Mulai Sekarang</div>
+    <h2 class="cta-banner__title">
+      Siap Tingkatkan <span>Bisnis Anda</span>?
+    </h2>
+    <p class="cta-banner__sub">
+      Konsultasi gratis, tanpa komitmen. Tim kami siap membantu Anda menemukan solusi digital yang tepat dan terjangkau.
+    </p>
+    <div class="cta-banner__actions">
+      <a href="#" class="btn btn--wa btn--lg" id="cta-wa-btn">
+        <i class="fa-brands fa-whatsapp"></i> Chat via WhatsApp
+      </a>
+      <a href="#layanan" class="btn btn--outline btn--lg">
+        <i class="fa-solid fa-th-large"></i> Lihat Layanan
+      </a>
+    </div>
+    <div class="cta-contact-info" id="cta-contact-info">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════ -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <!-- Brand -->
+      <div class="footer__brand">
+        <a href="#" class="nav-logo">
+          <img src="assets/images/logo.svg" alt="Logo" width="36" height="36" />
+          <div class="nav-logo-text">
+            <span class="js-school-name">IT School</span>
+            <span class="js-school-tagline">Solusi Digital</span>
+          </div>
+        </a>
+        <p class="footer__tagline">
+          Membantu UMKM dan pengusaha Indonesia bertumbuh melalui teknologi digital yang terjangkau dan berkualitas.
+        </p>
+        <div class="footer__socials" id="footer-socials">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="footer__col-title">Navigasi</h4>
+        <ul class="footer__links">
+          <li><a href="#layanan" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Layanan</a></li>
+          <li><a href="#paket" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Paket &amp; Harga</a></li>
+          <li><a href="#portfolio" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Portfolio</a></li>
+          <li><a href="#testimoni" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Testimoni</a></li>
+          <li><a href="#faq" class="footer__link"><i class="fa-solid fa-chevron-right"></i> FAQ</a></li>
+          <li><a href="#kontak" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="footer__col-title">Layanan</h4>
+        <ul class="footer__links">
+          <li><a href="#layanan" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Web Development</a></li>
+          <li><a href="#layanan" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Fotografi</a></li>
+          <li><a href="#layanan" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Videografi</a></li>
+          <li><a href="#layanan" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Robotika</a></li>
+          <li><a href="#layanan" class="footer__link"><i class="fa-solid fa-chevron-right"></i> IoT</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="footer__col-title">Hubungi Kami</h4>
+        <div id="footer-contact">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p class="footer__copyright" id="footer-copyright">
+      <!-- Rendered by JS -->
+    </p>
+    <div class="footer__bottom-links">
+      <a href="#">Kebijakan Privasi</a>
+      <a href="#">Syarat &amp; Ketentuan</a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════
+     FLOATING WhatsApp BUTTON
+════════════════════════════════════════════════════ -->
+<a href="#" class="wa-float" id="wa-float-btn" aria-label="Chat WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="wa-tooltip">Chat dengan Kami</span>
+</a>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/whatsapp.js"></script>
+<script src="assets/js/render.js"></script>
+<script src="assets/js/filter.js"></script>
+<script src="assets/js/modal.js"></script>
+<script src="assets/js/navbar.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
